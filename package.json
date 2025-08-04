@@ -1,6 +1,7 @@
 {
   "name": "react-essentials-start",
-  "homepage": "https://github.com/diimas666/react-tabs",
+  "homepage": "https://diimas666.github.io/react-tabs",
+
   "version": "0.0.0",
   "scripts": {
     "dev": "vite",
